@@ -1,0 +1,22 @@
+# Fill this in so GitHub shows a "Cite this repository" button.
+# Check it at https://citation-file-format.github.io/
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "REPO-NAME"
+authors:
+  - family-names: "Lastname"
+    given-names: "Firstname"
+    affiliation: "Zhang Lab"
+repository-code: "https://github.com/Zhanglabsuny/REPO-NAME"
+version: "0.1.0"
+date-released: "2026-01-01"
+# For paper repos, add the paper once it's out:
+# preferred-citation:
+#   type: article
+#   title: "Paper title"
+#   authors:
+#     - family-names: "Lastname"
+#       given-names: "Firstname"
+#   journal: "Journal"
+#   year: 2026
+#   doi: "10.xxxx/xxxxx"
